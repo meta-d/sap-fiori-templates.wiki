@@ -1,6 +1,6 @@
 # 授权
 
-[**English**](../../s4h/Authorization.md) | **中文**
+[**English**](../../s4h/s4h-Authorization.md) | **中文**
 
 菜单授权是指用户在登录系统后，根据用户的权限，显示不同的菜单项。
 

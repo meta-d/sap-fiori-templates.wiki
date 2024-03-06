@@ -1,6 +1,6 @@
 # Fiori Legacy Apps
 
-English | [**中文**](../zh/s4h/Legacy.md)
+English | [**中文**](../zh/s4h/zh-s4h-Legacy.md)
 
 This article introduces the method of automatically integrating legacy Fiori apps and the integration configuration of custom Fiori app routes in this project.
 
