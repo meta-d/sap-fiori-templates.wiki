@@ -1,4 +1,4 @@
-English | [**中文**](zh.copilot.Setup)
+English | [**中文**](zh.Copilot%3ASetup)
 
 # AI Copilot
 

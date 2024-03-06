@@ -1,4 +1,4 @@
-[**English**](copilot.Setup) | **中文**
+[**English**](Copilot%3ASetup) | **中文**
 
 # AI 副驾驶
 

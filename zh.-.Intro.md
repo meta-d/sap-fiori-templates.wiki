@@ -58,22 +58,85 @@
 
 这就是我们进行这个项目的方式。
 
-### 基础框架
+### 功能
 
-此项目是一个完整的基础框架，可用于快速构建 SAP Fiori 应用程序并一键部署到 SAP 系统中。项目中已有模版包括 Vue、Angular、React 框架的代码，完整功能的模版目前以 [Angular](https://github.com/meta-d/sap-fiori-templates/tree/main/btp-cap-monorepo) 框架为主。
+#### 基础框架
+
+此项目是一个完整的基础框架，可用于快速构建 SAP Fiori 应用程序并一键部署到 SAP 系统中。项目中已有模版包括 Vue、Angular、React 框架的代码，[完整功能的模版](https://github.com/meta-d/sap-fiori-templates/tree/main/btp-cap-monorepo)目前以 [Angular](https://angular.dev) 框架为主。
 
 ![Angular application architecture](https://angularexperts.imgix.net/products/ebook-angular-enterprise-architecture/v2/diagram.webp?auto=format&w=1440)
 
-### 组件模版
+#### 功能组件模版
 
-此项目提供了大量预定义的功能组件模版，可用于创建各种类型的应用程序，包括工作流、分析、事务和 AI 应用。
+此项目提供了大量预定义的功能组件模版，可用于创建各种类型的应用程序，包括工作流、分析、事务和 AI 应用。还有各种功能演示如：仪表板、工作台、消息提示、弹出窗口、图形、富文本、表格等。
+
+![Adv Page](./images/feature-adv-page.png)
+
+#### 无缝集成旧 Fiori 应用
+
+此项目可以集成原有的 Fiori 应用，无需修改原有的 Fiori 应用代码，做到无缝集成升级。框架自动获取系统中已有 Fiori 应用加载为应用菜单，并且以多页签形式在同一页面中打开多个应用。
+
+![Legacy Fiori App](./images/legacy-fiori-app.png)
+
+#### 嵌入式分析框架
+
+此框架提供了嵌入式分析框架，可用于快速构建嵌入式分析应用程序。嵌入式分析框架可以读取并分析系统中所有的Cube（BW或CDS）模型，拖拽成需要的分析图形后还可以编辑成最终的分析仪表板页面，在此过程中还可以使用 AI 副驾驶辅助分析。
+
+![Embedded BI Schema](./images/embedded-bi-schema.png)
+
+#### AI Copilot
+此项目提供了 [AI Copilot 功能](zh.Copilot%3ASetup)，可用于快速构建 AI 应用程序。
+使用 AI Copilot 来辅助嵌入式分析功能，制作数据分析图形。还可以通过自定义 Copilot 命令来让 AI 操作指定的动作函数，以实现 AI 能力在 ERP 系统中的特定扩展。
+
+#### OData 客户端框架
+此项目提供了 OData 客户端框架，可用于快速构建消费 OData 服务的客户端应用程序。 此OData客户端框架以函数式编程的方式实现快速地消费 OData 服务，使用 TypeScript 语言具有强大的类型检查能力。
+
+![OData Client](./images/odata-client.png)
+
+### 设计
+
+项目整体设计遵守了现代前端框架的设计原则 [Ant Design](https://ant-design.antgroup.com/index-cn)，采用了组件化开发模式，使得代码结构更清晰、可维护性更高。
+
+![Ant Design](images/antd.png)
+
+### 系统定制
+
+在统一的设计原则基础上此框架提供了大量的定制化选项，开发者可以根据项目需求轻松地定制 UI 风格和布局。
+
+- Light / Dark 主题切换
+- 菜单栏主题
+- 主颜色定制
+- Fiori 应用主题
+- 导航菜单栏模式
+- 固定侧边栏
+- 固定头部栏
+- 显示标签页面栏
+- 固定标签页面栏
+- WebGUI 页面的打开模式
+
+![UI Custom](images/custom-ui.png)
 
 ## 如何做
 
 这就是我们在这个项目中正在做的事情。
 
+### S4HANA 平台
+
+
+### SAP BTP 平台
+
+此项目还可以一键部署到 SAP BTP 平台，作为 SAP S4H 公有云系统的定制微服务平台是个不错的选择。
+
 ## 效果截图
 
-![Notifications](./images/dashboard.png)
-![Notifications](./images/dark-theme.png)
-![Notifications](./images/fiori-app.png)
+### Personal Page
+
+![Personal Page](./images/personal-page.png)
+
+### Dashboard
+
+![Dashboard](./images/dashboard.png)
+
+### Dark Theme
+
+![Dark Theme](./images/dark-theme.png)
