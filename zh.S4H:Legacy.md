@@ -1,4 +1,4 @@
-[**English**](S4H\:Legacy) | **中文**
+[**English**](S4H%3ALegacy) | **中文**
 
 # Fiori 遗留应用
 

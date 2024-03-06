@@ -19,10 +19,10 @@ This document lists various technical documents involved in this project, includ
 
 ## S4H & Fiori
 
-- [Deploy](./-.Deploy)
-- [Fiori Legacy Apps](./s4h.Legacy)
-- [Notification](./s4h.Notification)
-- [Authorization](./s4h.Authorization)
+- [Deploy](-.Deploy)
+- [Fiori Legacy Apps](S4H%3ALegacy)
+- [Notification](S4H%3ANotification)
+- [Authorization](S4H%3AAuthorization)
 
 ## Copilot
 
