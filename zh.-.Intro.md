@@ -2,8 +2,7 @@
 
 # 简介
 
-
-## Why
+## 为什么
 
 ### 传统 Fiori 框架的挑战
 
@@ -55,15 +54,25 @@
 
 综上所述，采用基于现代前端框架的 SAP Fiori 新框架，可以为客户带来更高效、更智能、更具竞争力的 SAP 应用解决方案。
 
-## What
+## 是什么
 
-This is what we are doing in this project.
+这就是我们进行这个项目的方式。
 
-## How
+### 基础框架
 
-This is how we are doing this project.
+此项目是一个完整的基础框架，可用于快速构建 SAP Fiori 应用程序并一键部署到 SAP 系统中。项目中已有模版包括 Vue、Angular、React 框架的代码，完整功能的模版目前以 [Angular](https://github.com/meta-d/sap-fiori-templates/tree/main/btp-cap-monorepo) 框架为主。
 
-## Screenshots
+![Angular application architecture](https://angularexperts.imgix.net/products/ebook-angular-enterprise-architecture/v2/diagram.webp?auto=format&w=1440)
+
+### 组件模版
+
+此项目提供了大量预定义的功能组件模版，可用于创建各种类型的应用程序，包括工作流、分析、事务和 AI 应用。
+
+## 如何做
+
+这就是我们在这个项目中正在做的事情。
+
+## 效果截图
 
 ![Notifications](./images/dashboard.png)
 ![Notifications](./images/dark-theme.png)

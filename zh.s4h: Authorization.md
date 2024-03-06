@@ -1,4 +1,4 @@
-[**English**](s4h.Authorization) | **中文**
+[**English**](s4h:Authorization) | **中文**
 
 # 授权
 
