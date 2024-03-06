@@ -1,6 +1,6 @@
-# AI Copilot
+English | [**中文**](zh.copilot.Setup)
 
-English | [**中文**](../zh/copilot/Setup.md)
+# AI Copilot
 
 ## How to Setup
 

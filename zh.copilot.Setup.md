@@ -1,6 +1,6 @@
-# AI 副驾驶
+[**English**](copilot.Setup) | **中文**
 
-[**English**](../../copilot/Setup.md) | **中文**
+# AI 副驾驶
 
 ## 如何安装
 

@@ -1,6 +1,6 @@
-# Authorization
-
 English | [**中文**](zh.s4h.Authorization)
+
+# Authorization
 
 Menu authorization refers to displaying different menu items based on the user's permissions after logging into the system.
 
