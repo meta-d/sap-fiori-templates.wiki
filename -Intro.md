@@ -1,4 +1,4 @@
-English | [**中文**](zh.-.Intro)
+English | [**中文**](zh.-Intro)
 
 # Introduction
 

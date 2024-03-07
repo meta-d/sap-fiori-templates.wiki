@@ -1,11 +1,11 @@
-Welcome to the sap-fiori-templates wiki!
+Welcome to the SAP Fiori **NGen** wiki!
 
 This document lists various technical documents involved in this project, including but not limited to SAP BTP platform project technical documents, SAP Fiori project technical documents, Embedded Analytics project technical documents, etc.
 
 ## Common
 
-- [Introduction](./-.Intro)
-- [PWA](./-.PWA)
+- [Introduction](./-Intro)
+- [PWA](./-PWA)
 
 ## BTP
 
@@ -19,7 +19,8 @@ This document lists various technical documents involved in this project, includ
 
 ## S4H & Fiori
 
-- [Deploy](-.Deploy)
+- [Getting Started](S4H%3AGettingStarted)
+- [Deploy](-Deploy)
 - [Fiori Legacy Apps](S4H%3ALegacy)
 - [Notification](S4H%3ANotification)
 - [Authorization](S4H%3AAuthorization)
@@ -30,4 +31,4 @@ This document lists various technical documents involved in this project, includ
 
 ## Embedded Analytics
 
-- [BI](./-.BI)
+- [BI](./-BI)
