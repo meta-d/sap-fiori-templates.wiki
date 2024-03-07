@@ -1,4 +1,4 @@
-English | [**中文**](zh.S4H%3AAuthorization)
+English | [**中文**](zh.S4H.Authorization)
 
 # Authorization
 

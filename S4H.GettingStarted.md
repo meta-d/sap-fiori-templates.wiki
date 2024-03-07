@@ -1,3 +1,5 @@
+English | [**中文**](zh.S4H.GettingStarted)
+
 # 🚀 Getting Started
 
 ## 📋 Prerequisites
@@ -13,6 +15,15 @@
 4. Change the attribute `platform` in the `apps/launchpad/src/environments/environment.development.ts` (and `apps/launchpad/src/environments/environment.ts`) file to value __*S4H*__ to match your environment.
 5. Start webapp `npm run start:mock` or `yarn start:mock`
 6. Open the webapp in your browser: [http://localhost:4200](http://localhost:4200)
+
+:::tip Network Error
+If you encounter a network error during the installation, you can use different npm registry to install the dependencies. For example,
+
+```bash
+npm install --legacy-peer-deps --registry=http://registry.npmmirror.com
+```
+
+:::
 
 ## 📡 Live Server
 
@@ -36,29 +47,29 @@ Then running `npm run start:s4h:live` or `yarn start:s4h:live` to start the loca
 
 ## 🌱 Environments
 
-There is various environment variables that can be set to control the behavior of the application. See [Environments](-Environments)
+There is various environment variables that can be set to control the behavior of the application. See [Environments](.Environments)
 
 ## 🔒 Authorizations
 
 Menu authorization refers to displaying different menu app items based on the user's permissions after logging into the system.
-See [Authorization](S4H%3AAuthorization) for more details.
+See [Authorization](S4H.Authorization) for more details.
 
 ## 🏚️ Fiori Legacy Apps
 
-How to automatically integrating legacy Fiori apps and the integration configuration of custom Fiori app routes in this project. See [Fiori Legacy Apps](S4H%3ALegacy) for more details.
+How to automatically integrating legacy Fiori apps and the integration configuration of custom Fiori app routes in this project. See [Fiori Legacy Apps](S4H.Legacy) for more details.
 
 ## 🔌 Call OData Service
 
-How to call OData service in the project. See [Call OData Service](-OData) for more details.
+How to call OData service in the project. See [Call OData Service](.OData) for more details.
 
 ## 🔖 Page Component
 
-How to create a page component in the project. See [Page Component](-Page) for more details.
+How to create a page component in the project. See [Page Component](.Page) for more details.
 
 ## 🚀 Deploy
 
-How to deploy the project to the SAP S4H Platform. See [Deploy](-Deploy) for more details.
+How to deploy the project to the SAP S4H Platform. See [Deploy](.Deploy) for more details.
 
 ## 📁 Git Push
 
-How to push the project to the Git repository. See [Git Push](-Git) for more details.
+How to push the project to the Git repository. See [Git Push](.Git) for more details.

@@ -4,8 +4,12 @@ This document lists various technical documents involved in this project, includ
 
 ## Common
 
-- [Introduction](./-Intro)
-- [PWA](./-PWA)
+- [Introduction](.Intro)
+- [Environments](.Environments)
+- [OData](.OData)
+- [Page](.Page)
+- [Git](.Git)
+- [PWA](.PWA)
 
 ## BTP
 
@@ -19,16 +23,16 @@ This document lists various technical documents involved in this project, includ
 
 ## S4H & Fiori
 
-- [Getting Started](S4H%3AGettingStarted)
-- [Deploy](-Deploy)
-- [Fiori Legacy Apps](S4H%3ALegacy)
-- [Notification](S4H%3ANotification)
-- [Authorization](S4H%3AAuthorization)
+- [Getting Started](S4H.GettingStarted)
+- [Deploy](.Deploy)
+- [Fiori Legacy Apps](S4H.Legacy)
+- [Notification](S4H.Notification)
+- [Authorization](S4H.Authorization)
 
 ## Copilot
 
-- [Setup](./copilot.Setup)
+- [Setup](Copilot.Setup)
 
 ## Embedded Analytics
 
-- [BI](./-BI)
+- [BI](.BI)

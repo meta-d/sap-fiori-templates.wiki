@@ -1,3 +1,5 @@
+[**English**](S4H.GettingStarted) | **中文**
+
 # 🚀 Getting Started
 
 ## 📦 Installation

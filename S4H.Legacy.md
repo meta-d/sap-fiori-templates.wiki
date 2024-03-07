@@ -1,4 +1,4 @@
-English | [**中文**](zh.S4H%3ALegacy)
+English | [**中文**](zh.S4H.Legacy)
 
 # Fiori Legacy Apps
 

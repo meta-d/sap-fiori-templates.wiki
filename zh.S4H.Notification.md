@@ -1,4 +1,4 @@
-[**English**](S4H%3ANotification) | **中文**
+[**English**](S4H.Notification) | **中文**
 
 # 📨 通知
 

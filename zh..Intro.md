@@ -1,4 +1,4 @@
-[**English**](-Intro) | **中文**
+[**English**](.Intro) | **中文**
 
 # 为什么要 NGen
 
@@ -77,7 +77,7 @@ NGen 是一个基于现代前端框架如 Angular/Vue 开发的 SAP Fiori 框架
 ![Embedded BI Schema](./images/embedded-bi-schema.png)
 
 ### AI Copilot
-此项目提供了 [AI Copilot 功能](zh.Copilot%3ASetup)，可用于快速构建 AI 应用程序。
+此项目提供了 [AI Copilot 功能](zh.Copilot.Setup)，可用于快速构建 AI 应用程序。
 使用 AI Copilot 来辅助嵌入式分析功能，制作数据分析图形。还可以通过自定义 Copilot 命令来让 AI 操作指定的动作函数，以实现 AI 能力在 ERP 系统中的特定扩展。
 
 ### OData 客户端框架
@@ -126,7 +126,7 @@ NGen 项目整体设计遵守了现代前端框架的设计原则 [Ant Design](h
 
 ## S4H 平台
 
-[快速开始](zh.S4H%3AGettingStarted)。
+[快速开始](zh.S4H.GettingStarted)。
 
 ## SAP BTP 平台
 
