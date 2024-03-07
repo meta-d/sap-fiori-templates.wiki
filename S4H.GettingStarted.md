@@ -16,14 +16,14 @@ English | [**中文**](zh.S4H.GettingStarted)
 5. Start webapp `npm run start:mock` or `yarn start:mock`
 6. Open the webapp in your browser: [http://localhost:4200](http://localhost:4200)
 
-:::tip Network Error
-If you encounter a network error during the installation, you can use different npm registry to install the dependencies. For example,
-
-```bash
-npm install --legacy-peer-deps --registry=http://registry.npmmirror.com
-```
-
-:::
+> Tip: Network Error
+>
+> If you encounter a network error during the installation, you can use different npm registry to install the dependencies. For example,
+>
+>  ```bash
+>  npm install --legacy-peer-deps --registry=http://registry.npmmirror.com
+>  ```
+> 
 
 ## 📡 Live Server
 

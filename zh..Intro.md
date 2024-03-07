@@ -122,7 +122,7 @@ NGen 项目整体设计遵守了现代前端框架的设计原则 [Ant Design](h
 
 # NGen 如何使用
 
-如何快速使用 NGen 框架，可以参考 [快速开始](zh.Getting%20Started)。
+NGen 项目可以部署到以下两个平台。
 
 ## S4H 平台
 
@@ -131,6 +131,8 @@ NGen 项目整体设计遵守了现代前端框架的设计原则 [Ant Design](h
 ## SAP BTP 平台
 
 此项目还可以一键部署到 SAP BTP 平台，作为 SAP S4H 公有云系统的定制微服务平台是个不错的选择。
+
+TODO
 
 # 效果截图
 

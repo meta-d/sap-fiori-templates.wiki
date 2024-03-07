@@ -16,14 +16,13 @@
 5. 启动 webapp：`npm run start:mock` 或 `yarn start:mock`
 6. 在浏览器中打开 webapp：[http://localhost:4200](http://localhost:4200)
 
-:::tip 网络错误
-如果在安装过程中遇到网络错误，您可以使用不同的 npm 注册表来安装依赖项。例如，
-
-```bash
-npm install --legacy-peer-deps --registry=http://registry.npmmirror.com
-```
-
-:::
+> Tip 网络错误
+> 如果在安装过程中遇到网络错误，您可以使用不同的 npm 注册表来安装依赖项。例如，
+>
+> ```bash
+> npm install --legacy-peer-deps --registry=http://registry.npmmirror.com
+> ```
+>
 
 ## 📡 实时服务器
 
