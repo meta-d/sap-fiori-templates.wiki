@@ -13,7 +13,7 @@
 
 ```javascript routing.ts
 [
-{
+  {
     path: 'admin',
     title: 'Admin',
     data: {
@@ -28,7 +28,7 @@
 +      }
     },
     loadChildren: () => import('./pages/admin/admin-routing').then((m) => m.default)
-},
+  },
 ]
 ```
 

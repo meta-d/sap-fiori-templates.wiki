@@ -13,7 +13,7 @@ For example, the following is an example of restricting access to a specific rou
 
 ```javascript routing.ts
 [
-{
+  {
     path: 'admin',
     title: 'Admin',
     data: {
@@ -28,7 +28,7 @@ For example, the following is an example of restricting access to a specific rou
 +      }
     },
     loadChildren: () => import('./pages/admin/admin-routing').then((m) => m.default)
-},
+  },
 ]
 ```
 
