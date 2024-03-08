@@ -1,5 +1,7 @@
 [**English**](S4H.GettingStarted) | **中文**
 
+- [🛠️ NGen 介绍](zh..Intro)
+ 
 # 🚀 快速开始
 
 ## 📋 先决条件
@@ -54,20 +56,30 @@
 
 ## 🏚️ Fiori 传统应用
 
-如何自动集成传统 Fiori 应用程序以及此项目中自定义 Fiori 应用程序路由的集成配置。有关更多详细信息，请参阅 [Fiori Legacy Apps](S4H.Legacy)。
+如果将 NGen 平台部署在 S4H 系统上，并且在 S4H 系统中已有传统 Fiori 应用程序，您可以了解如何在 NGen 中自动集成传统 Fiori 应用程序以及
+NGen 平台中自定义 Fiori 应用程序路由的配置。
+
+有关更多详细信息，请参阅 [集成 Fiori 遗留应用](zh.S4H.Legacy)。
 
 ## 🔌 调用 OData 服务
 
-如何在项目中调用 OData 服务。有关更多详细信息，请参阅 [Call OData Service](.OData)。
+在 NGen 中我们提供了一套完整的 OData 服务调用方案，您可以了解如何在项目中调用 OData 服务。
+
+有关更多详细信息，请参阅 [如何调用 OData 服务](.OData)。
 
 ## 🔖 页面组件
 
-如何在项目中创建页面组件。有关更多详细信息，请参阅 [Page Component](.Page)。
+实际项目中主要工作是为每个需求开发页面应用，如何在项目中快速创建页面组件，有关更多详细信息，请参阅 [创建页面组件](zh..Page)。
 
 ## 🚀 部署
 
-如何将项目部署到 SAP S4H 平台。有关更多详细信息，请参阅 [Deploy](.Deploy)。
+程序一切就绪后，接下来如何将项目部署到 SAP S4H 平台。有关更多详细信息，请参阅 [Deploy](.Deploy)。
 
 ## 📁 Git 推送
 
-如何将项目推送到 Git 存储库。有关更多详细信息，请参阅 [Git Push](.Git)。
+项目开发完成后，团队需要对项目源代码进行有效管理。接下来如何使用 Git 仓库对项目进行版本控制，有关更多详细信息，请参阅 [Git 仓库](.GitRepository)。
+
+## 📨 通知
+
+**NGen** 平台支持 SAP S4H 系统中的消息通知机制，S4H 系统开启消息通知服务后 NGen 平台会自动获取服务器消息通知。
+如何在 NGen 中配置 Fiori 通知，有关更多详细信息，请参阅 [通知](zh.S4H.Notification)。

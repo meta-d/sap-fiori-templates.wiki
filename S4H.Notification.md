@@ -1,5 +1,8 @@
 **English** | [**中文**](zh.S4H.Notification)
 
+- [🛠️ NGen Introdunction](.Intro)
+- [🚀 Getting Started](S4H.GettingStarted)
+
 # 📨 Notifications
 
 > Notifications are the best way to make users aware of a situation that requires timely action or attention. This could be a situation that has just arisen or a task triggered by a workflow.
@@ -10,7 +13,7 @@ You can enable Fiori notification refer to this blog [Fiori Launchpad – Notifi
 
 Users access notifications by clicking the bell icon in the shell bar at the top right of the screen.
 
-![Notifications](../images/notifications.png)
+![Notifications](images/notifications.png)
 
 In the notifications popover, the user can order notifications in various ways, take action, and navigate to the source of a specific notification.
 

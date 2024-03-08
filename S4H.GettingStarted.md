@@ -1,5 +1,7 @@
 English | [**中文**](zh.S4H.GettingStarted)
 
+- [🛠️ NGen Introdunction](.Intro)
+
 # 🚀 Getting Started
 
 ## 📋 Prerequisites
@@ -54,22 +56,38 @@ There is various environment variables that can be set to control the behavior o
 Menu authorization refers to displaying different menu app items based on the user's permissions after logging into the system.
 See [Authorization](S4H.Authorization) for more details.
 
-## 🏚️ Fiori Legacy Apps
+## 🏚️ Fiori Legacy Applications
 
-How to automatically integrating legacy Fiori apps and the integration configuration of custom Fiori app routes in this project. See [Fiori Legacy Apps](S4H.Legacy) for more details.
+If the NGen platform is deployed on an S4H system and there are existing traditional Fiori applications within the S4H system, you can learn how to automatically integrate traditional Fiori applications in NGen and configure custom Fiori application routing within the NGen platform.
 
-## 🔌 Call OData Service
+For more detailed information, please refer to [Integrating Fiori Legacy Applications](S4H.Legacy).
 
-How to call OData service in the project. See [Call OData Service](.OData) for more details.
+## 🔌 Calling OData Services
 
-## 🔖 Page Component
+In NGen, we provide a comprehensive solution for calling OData services in your projects.
 
-How to create a page component in the project. See [Page Component](.Page) for more details.
+For more detailed information, please refer to [How to Call OData Services](.OData).
 
-## 🚀 Deploy
+## 🔖 Page Components
 
-How to deploy the project to the SAP S4H Platform. See [Deploy](.Deploy) for more details.
+The primary task in real projects is to develop page applications for each requirement. Learn how to quickly create page components in your project.
+
+For more detailed information, please refer to [Creating Page Components](.Page).
+
+## 🚀 Deployment
+
+Once the program is ready, the next step is to deploy the project to the SAP S4H platform.
+
+For more detailed information, please refer to [Deploy](.Deploy).
 
 ## 📁 Git Push
 
-How to push the project to the Git repository. See [Git Push](.Git) for more details.
+After the project development is complete, the team needs to effectively manage the project source code. Learn how to use Git repositories for version control of your project.
+
+For more detailed information, please refer to [Git Repository](.GitRepository).
+
+## 📨 Notifications
+
+The **NGen** platform supports the notification mechanism within SAP S4H systems. Once the notification service is enabled in the S4H system, the NGen platform will automatically retrieve server notifications.
+
+For more detailed information on configuring Fiori notifications in NGen, please refer to [Notifications](S4H.Notification).

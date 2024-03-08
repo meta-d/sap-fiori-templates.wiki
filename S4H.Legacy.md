@@ -1,5 +1,8 @@
 English | [**中文**](zh.S4H.Legacy)
 
+- [🛠️ NGen Introdunction](.Intro)
+- [🚀 Getting Started](S4H.GettingStarted)
+
 # Fiori Legacy Apps
 
 This article introduces the method of automatically integrating legacy Fiori apps and the integration configuration of custom Fiori app routes in this project.

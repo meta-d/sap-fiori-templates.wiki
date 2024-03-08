@@ -1,5 +1,8 @@
 [**English**](S4H.Authorization) | **中文**
 
+- [🛠️ NGen 介绍](zh..Intro)
+- [🚀 快速开始](zh.S4H.GettingStarted)
+
 # 授权
 
 菜单授权是指用户在登录系统后，根据用户的权限，显示不同的菜单项。

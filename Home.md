@@ -8,7 +8,8 @@ This document lists various technical documents involved in this project, includ
 - [Environments](.Environments)
 - [OData](.OData)
 - [Page](.Page)
-- [Git](.Git)
+- [i18n](.Translate)
+- [Git](.GitRepository)
 - [PWA](.PWA)
 
 ## BTP
@@ -23,10 +24,10 @@ This document lists various technical documents involved in this project, includ
 
 ## S4H & Fiori
 
-- [Getting Started](S4H.GettingStarted)
+- [🚀 Getting Started](S4H.GettingStarted)
 - [Deploy](.Deploy)
 - [Fiori Legacy Apps](S4H.Legacy)
-- [Notification](S4H.Notification)
+- [📨 Notification](S4H.Notification)
 - [Authorization](S4H.Authorization)
 
 ## Copilot

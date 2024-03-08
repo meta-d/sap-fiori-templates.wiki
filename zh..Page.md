@@ -1,5 +1,8 @@
 [**English**](.Page) | **中文**
 
+- [🛠️ NGen 介绍](zh..Intro)
+- [🚀 快速开始](zh.S4H.GettingStarted)
+
 # 新页面
 
 ## 🏗️ 应用结构

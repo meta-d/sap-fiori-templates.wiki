@@ -1,5 +1,8 @@
 [**English**](Copilot.Setup) | **中文**
 
+- [🛠️ NGen 介绍](zh..Intro)
+- [🚀 快速开始](zh.S4H.GettingStarted)
+
 # AI 副驾驶
 
 ## 如何安装

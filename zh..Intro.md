@@ -48,40 +48,42 @@
 
 # NGen 是什么
 
-NGen 是一个基于现代前端框架如 Angular/Vue 开发的 SAP Fiori 框架，旨在为用户提供更高效、更智能、更具竞争力的 SAP 应用解决方案。
+**NGen** 是一个基于现代前端框架如 Angular/Vue 开发的 SAP Fiori 框架，旨在为用户提供更高效、更智能、更具竞争力的 SAP 应用解决方案。
 
 ## 功能
 
 ### 基础框架
 
-此项目是一个完整的基础框架，可用于快速构建 SAP Fiori 应用程序并一键部署到 SAP 系统中。项目中已有模版包括 Vue、Angular、React 框架的代码，[完整功能的模版](https://github.com/meta-d/sap-fiori-templates/tree/main/btp-cap-monorepo)目前以 [Angular](https://angular.dev) 框架为主。
+NGen 项目是一个完整的基础框架，可用于快速构建 SAP Fiori 应用程序并一键部署到 SAP 系统中。项目中已有模版包括 Vue、Angular、React 框架的代码，[完整功能的模版](https://github.com/meta-d/sap-fiori-templates/tree/main/btp-cap-monorepo)目前以 [Angular](https://angular.dev) 框架为主。
 
 ![Angular application architecture](https://angularexperts.imgix.net/products/ebook-angular-enterprise-architecture/v2/diagram.webp?auto=format&w=1440)
 
 ### 功能组件模版
 
-此项目提供了大量预定义的功能组件模版，可用于创建各种类型的应用程序，包括工作流、分析、事务和 AI 应用。还有各种功能演示如：仪表板、工作台、消息提示、弹出窗口、图形、富文本、表格等。
+NGen 项目提供了大量预定义的功能组件模版，可用于创建各种类型的应用程序，包括工作流、分析、事务和 AI 应用。还有各种功能演示如：仪表板、工作台、消息提示、弹出窗口、图形、富文本、表格等。
 
 ![Adv Page](./images/feature-adv-page.png)
 
 ### 无缝集成旧 Fiori 应用
 
-此项目可以集成原有的 Fiori 应用，无需修改原有的 Fiori 应用代码，做到无缝集成升级。框架自动获取系统中已有 Fiori 应用加载为应用菜单，并且以多页签形式在同一页面中打开多个应用。
+NGen 项目可以集成遗留的 Fiori 应用，无需修改 Fiori 应用代码，做到无缝集成升级。框架自动获取系统中已有 Fiori 应用加载为应用菜单，并且以多页签形式在同一页面中打开多个应用。
 
 ![Legacy Fiori App](./images/legacy-fiori-app.png)
 
 ### 嵌入式分析框架
 
-此框架提供了嵌入式分析框架，可用于快速构建嵌入式分析应用程序。嵌入式分析框架可以读取并分析系统中所有的Cube（BW或CDS）模型，拖拽成需要的分析图形后还可以编辑成最终的分析仪表板页面，在此过程中还可以使用 AI 副驾驶辅助分析。
+NGen 项目提供了嵌入式分析框架，可用于快速构建嵌入式分析应用程序。嵌入式分析框架可以读取并分析系统中所有的Cube（BW或CDS）模型，拖拽成需要的分析图形后还可以编辑成最终的分析仪表板页面，在此过程中还可以使用 AI 副驾驶辅助分析。
 
 ![Embedded BI Schema](./images/embedded-bi-schema.png)
 
 ### AI Copilot
-此项目提供了 [AI Copilot 功能](zh.Copilot.Setup)，可用于快速构建 AI 应用程序。
+
+NGen 项目提供了 [AI Copilot 功能](zh.Copilot.Setup)，可用于快速构建 AI 应用程序。
 使用 AI Copilot 来辅助嵌入式分析功能，制作数据分析图形。还可以通过自定义 Copilot 命令来让 AI 操作指定的动作函数，以实现 AI 能力在 ERP 系统中的特定扩展。
 
 ### OData 客户端框架
-此项目提供了 OData 客户端框架，可用于快速构建消费 OData 服务的客户端应用程序。 此OData客户端框架以函数式编程的方式实现快速地消费 OData 服务，使用 TypeScript 语言具有强大的类型检查能力。
+
+NGen 项目提供了 OData 客户端框架，可用于快速构建消费 OData 服务的客户端应用程序。 此OData客户端框架以函数式编程的方式实现快速地消费 OData 服务，使用 TypeScript 语言具有强大的类型检查能力。
 
 ![OData Client](./images/odata-client.png)
 
@@ -126,7 +128,7 @@ NGen 项目可以部署到以下两个平台。
 
 ## S4H 平台
 
-[快速开始](zh.S4H.GettingStarted)。
+参考在 S4H 平台上如何 [快速开始](zh.S4H.GettingStarted)。
 
 ## SAP BTP 平台
 
@@ -136,14 +138,14 @@ TODO
 
 # 效果截图
 
-## Personal Page
+## 个人页面
 
 ![Personal Page](./images/personal-page.png)
 
-## Dashboard
+## 仪表板
 
 ![Dashboard](./images/dashboard.png)
 
-## Dark Theme
+## 暗色主题
 
 ![Dark Theme](./images/dark-theme.png)

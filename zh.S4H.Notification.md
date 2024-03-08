@@ -1,5 +1,8 @@
 [**English**](S4H.Notification) | **中文**
 
+- [🛠️ NGen 介绍](zh..Intro)
+- [🚀 快速开始](zh.S4H.GettingStarted)
+
 # 📨 通知
 
 > 通知是向用户提供及时行动或注意的最佳方式。这可能是刚刚出现的情况，也可能是由工作流触发的任务。
@@ -10,7 +13,7 @@
 
 用户通过点击屏幕右上角的 shell 栏中的铃铛图标来访问通知。
 
-![Notifications](../../images/notifications.png)
+![Notifications](images/notifications.png)
 
 在通知弹出窗口中，用户可以以各种方式对通知进行排序，执行操作，并导航到特定通知的源。
 

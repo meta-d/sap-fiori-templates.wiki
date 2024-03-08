@@ -1,6 +1,9 @@
 [**English**](S4H.Legacy) | **中文**
 
-# Fiori 遗留应用
+- [🛠️ NGen 介绍](zh..Intro)
+- [🚀 快速开始](zh.S4H.GettingStarted)
+
+# 集成 Fiori 遗留应用
 
 如何集成现有 S4H 系统中的 Fiori 应用遗留版本，本文介绍此项目自动集成遗留 Fiori 应用的方法和自定义 Fiori 应用路由的集成配置。
 
