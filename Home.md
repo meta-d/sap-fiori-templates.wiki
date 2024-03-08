@@ -2,19 +2,20 @@ Welcome to the SAP Fiori **NGen** wiki!
 
 This document lists various technical documents involved in this project, including but not limited to SAP BTP platform project technical documents, SAP Fiori project technical documents, Embedded Analytics project technical documents, etc.
 
+- [NGen Introduction](.Intro)
+
 ## Common
 
-- [Introduction](.Intro)
 - [Environments](.Environments)
 - [OData](.OData)
 - [Page](.Page)
-- [i18n](.Translate)
+- [🌍 i18n](.Translate)
 - [Git](.GitRepository)
 - [PWA](.PWA)
 
 ## BTP
 
-- [🚀 Get Started](./btp.GetStarted)
+- [🔧 Get Started](./btp.GetStarted)
 - [CAP](./btp.CAP)
 - [Cloud SDK](./btp.Cloud-SDK)
 - [Consume Remote Services](./btp.ConsumeRemoteServices)
@@ -24,16 +25,16 @@ This document lists various technical documents involved in this project, includ
 
 ## S4H & Fiori
 
-- [🚀 Getting Started](S4H.GettingStarted)
-- [Deploy](.Deploy)
-- [Fiori Legacy Apps](S4H.Legacy)
+- [🔧 Getting Started](S4H.GettingStarted)
+- [🚀 Deploy](.Deploy)
+- [📱 Fiori Legacy Apps](S4H.Legacy)
 - [📨 Notification](S4H.Notification)
-- [Authorization](S4H.Authorization)
+- [🔒 Authorization](S4H.Authorization)
 
 ## Copilot
 
-- [Setup](Copilot.Setup)
+- [Setup Copilot](Copilot.Setup)
 
 ## Embedded Analytics
 
-- [BI](.BI)
+- [Embedded BI](.BI)

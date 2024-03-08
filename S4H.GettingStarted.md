@@ -2,7 +2,7 @@ English | [**中文**](zh.S4H.GettingStarted)
 
 - [🛠️ NGen Introdunction](.Intro)
 
-# 🚀 Getting Started
+# 🔧 Getting Started
 
 ## 📋 Prerequisites
 

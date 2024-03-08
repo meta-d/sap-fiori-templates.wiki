@@ -39,11 +39,11 @@ src/app/pages/
 yarn nx g @nx/angular:component products --directory=apps/launchpad/src/app/pages/admin/products --nameAndDirectoryFormat=as-provided
 ```
 
-将页面组件添加到路由文件中，请参阅 [组件路由](#组件路由)。然后，您可以通过 `http://localhost:4200/admin/products` URL 访问该页面，**Admin** 菜单组中将呈现 **Products** 菜单。
+将页面组件添加到路由文件中，请参阅 [应用组件路由](#应用组件路由)。然后，您可以通过 `http://localhost:4200/admin/products` URL 访问该页面，**Admin** 菜单组中将呈现 **Products** 菜单。
 
 ## 路由
 
-### 组路由
+### 应用组路由
 
 如果创建了一个新组，您需要将组路由添加到 `src/app/app.routes.ts` 文件中：
 
@@ -74,9 +74,9 @@ export const appRoutes: Routes = [
 
 我们建议使用 `loadChildren` 来延迟加载组路由，以减少初始首页加载时间。
 
-有关 `authorization` 字段的详细信息，请参阅 [路由的授权配置](S4H.Authorization)。
+有关 `authorization` 字段的详细信息，请参阅 [路由的授权配置](zh.S4H.Authorization)。
 
-### 组件路由
+### 应用组件路由
 
 将新组件添加到组路由文件 `src/app/pages/admin/routing.ts`：
 
@@ -94,7 +94,7 @@ export default [
 ] as Routes
 ```
 
-您还可以为单个应用路由添加 *authorization* 检查配置，请参阅 [路由的授权配置](S4H.Authorization)。
+您还可以为单个应用路由添加 *authorization* 检查配置，请参阅 [路由的授权配置](zh.S4H.Authorization)。
 
 ## 组件
 

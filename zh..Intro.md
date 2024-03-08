@@ -81,6 +81,8 @@ NGen 项目提供了嵌入式分析框架，可用于快速构建嵌入式分析
 NGen 项目提供了 [AI Copilot 功能](zh.Copilot.Setup)，可用于快速构建 AI 应用程序。
 使用 AI Copilot 来辅助嵌入式分析功能，制作数据分析图形。还可以通过自定义 Copilot 命令来让 AI 操作指定的动作函数，以实现 AI 能力在 ERP 系统中的特定扩展。
 
+![AI Copilot](./images/ai-copilot.png)
+
 ### OData 客户端框架
 
 NGen 项目提供了 OData 客户端框架，可用于快速构建消费 OData 服务的客户端应用程序。 此OData客户端框架以函数式编程的方式实现快速地消费 OData 服务，使用 TypeScript 语言具有强大的类型检查能力。

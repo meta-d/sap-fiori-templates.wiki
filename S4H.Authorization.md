@@ -3,7 +3,7 @@ English | [**中文**](zh.S4H.Authorization)
 - [🛠️ NGen Introdunction](.Intro)
 - [🚀 Getting Started](S4H.GettingStarted)
 
-# Authorization
+# 🔒 Authorization
 
 Menu authorization refers to displaying different menu items based on the user's permissions after logging into the system.
 
