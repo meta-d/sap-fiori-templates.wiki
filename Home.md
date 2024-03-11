@@ -8,7 +8,8 @@ This document lists various technical documents involved in this project, includ
 
 - [Environments](.Environments)
 - [OData](.OData)
-- [Page](.Page)
+- [Application Page](.Page)
+- [🖥️📱 Responsive Web Design](.Responsive-Web-Design)
 - [🌍 i18n](.Translate)
 - [Git](.GitRepository)
 - [PWA](.PWA)
