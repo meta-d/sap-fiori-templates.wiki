@@ -3,7 +3,7 @@ English | [**中文**](zh.Copilot.Setup)
 - [🛠️ NGen Introdunction](.Intro)
 - [🚀 Getting Started](S4H.GettingStarted)
 
-# AI Copilot
+# 🤖 AI Copilot
 
 ## How to Setup
 

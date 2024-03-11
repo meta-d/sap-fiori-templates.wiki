@@ -2,7 +2,8 @@ Welcome to the SAP Fiori **NGen** wiki!
 
 This document lists various technical documents involved in this project, including but not limited to SAP BTP platform project technical documents, SAP Fiori project technical documents, Embedded Analytics project technical documents, etc.
 
-- [NGen Introduction](.Intro)
+- [👋 NGen Introduction](.Intro)
+- [🏆 Best Practices](Best-Practices)
 
 ## Common
 
@@ -34,8 +35,8 @@ This document lists various technical documents involved in this project, includ
 
 ## Copilot
 
-- [Setup Copilot](Copilot.Setup)
+- [🤖 Setup Copilot](Copilot.Setup)
 
 ## Embedded Analytics
 
-- [Embedded BI](.BI)
+- [📊 Embedded BI](.BI)
