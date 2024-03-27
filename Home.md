@@ -12,8 +12,9 @@ This document lists various technical documents involved in this project, includ
 - [Application Page](.Page)
 - [🖥️📱 Responsive Web Design](.Responsive-Web-Design)
 - [🌍 i18n](.Translate)
-- [Git](.GitRepository)
-- [PWA](.PWA)
+- [🐱 Git](.GitRepository)
+- [📱 PWA](.PWA)
+- [🎨 Theming](Theming)
 
 ## BTP
 
